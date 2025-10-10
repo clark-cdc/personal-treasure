@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "75f8879f7811f621",
+        "id": "2981b6575c922aa4",
         "type": "tabs",
         "children": [
           {
-            "id": "9f1c8657bb5d79e8",
+            "id": "9f7a16c922b8f224",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -30,19 +30,6 @@
     "id": "2b73502ccec246a1",
     "type": "mobile-drawer",
     "children": [
-      {
-        "id": "cc58a1c86ee2e14e",
-        "type": "leaf",
-        "state": {
-          "type": "file-explorer",
-          "state": {
-            "sortOrder": "alphabetical",
-            "autoReveal": false
-          },
-          "icon": "lucide-folder-closed",
-          "title": "Files"
-        }
-      },
       {
         "id": "7f1561c1262f54d2",
         "type": "leaf",
@@ -83,6 +70,19 @@
           "state": {},
           "icon": "lucide-bookmark",
           "title": "Bookmarks"
+        }
+      },
+      {
+        "id": "63b8ac3f01decb10",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
         }
       }
     ],
@@ -164,6 +164,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9f1c8657bb5d79e8",
-  "lastOpenFiles": []
+  "active": "9f7a16c922b8f224",
+  "lastOpenFiles": [
+    "readme.md",
+    "Untitled.canvas",
+    "Untitled.md",
+    "Untitled"
+  ]
 }
